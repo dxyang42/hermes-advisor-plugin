@@ -1,0 +1,3 @@
+name: advisor
+version: 1.0.0
+description: "Smarter advisor model plugin — consult a more expensive LLM for high-stakes decisions via consult_advisor tool or /advisor slash command."
